@@ -1,0 +1,7 @@
+Admin
+Email: admin@bagstore.test
+Password: Admin123!
+
+Buyer
+Email: buyer@bagstore.test
+Password: Buyer123!
